@@ -1,0 +1,6 @@
+# For running EvenOdds on your own laptop. The server uses the file in the infra repo.
+services:
+  evenodds:
+    build: ./server
+    ports:
+      - "127.0.0.1:8001:8000"
